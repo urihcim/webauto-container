@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/urihcim/webauto-container/compare/v1.0.3...v1.0.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump oven/bun from 1.4.4-slim to 1.4.5-slim ([#64](https://github.com/urihcim/webauto-container/issues/64)) ([d1d28d3](https://github.com/urihcim/webauto-container/commit/d1d28d333146bddb2ed6244db962d21fbf9df8de))
+
 ## [1.0.3](https://github.com/urihcim/webauto-container/compare/v1.0.2...v1.0.3) (2026-11-22)
 
 
