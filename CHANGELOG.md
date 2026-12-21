@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.5](https://github.com/urihcim/webauto-container/compare/v1.0.4...v1.0.5) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump node from 26.14.0-slim to 26.15.0-slim ([#69](https://github.com/urihcim/webauto-container/issues/69)) ([4dc7fdb](https://github.com/urihcim/webauto-container/commit/4dc7fdb6c6806da98d10f0a8c9c85a8a70f6a4a3))
+* **deps:** bump playwright-core from 1.65.2 to 1.66.0 ([#71](https://github.com/urihcim/webauto-container/issues/71)) ([f35cd6b](https://github.com/urihcim/webauto-container/commit/f35cd6b5a54c34401a2c87f8c66e6f602ca8114a))
+
 ## [1.0.4](https://github.com/urihcim/webauto-container/compare/v1.0.3...v1.0.4) (2026-12-07)
 
 
